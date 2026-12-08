@@ -12,6 +12,8 @@ frontend/.env
 # Build outputs
 frontend/dist/
 dist/
+build/
+frontend/build/
 
 # Logs and OS files
 *.log
